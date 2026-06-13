@@ -4,6 +4,7 @@
 
 **Author:** Yashaswini Kulshrestha  
 **Assignment:** GoComet Full-Stack AI Engineer · DAW Part 1
+**Youtube video:** [https://youtu.be/YlGu911arP8] Video link
 
 ---
 
